@@ -1,0 +1,139 @@
+body{
+    background-image: url(./shara\ desert.jpg);
+    padding-top: 15px;
+    padding-left: 80px;
+    padding-right: 80px;
+}
+
+.logo{
+    height: 50px;
+    width: 50px;
+}
+.menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    justify-items: center;
+    
+}
+.menu2{
+    display: flex;
+    justify-items: center;
+   margin-right: 15px;
+    justify-items: center;
+    align-items: center;
+    text-align: white;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none;
+}
+.nav{
+    margin: 15px;
+    
+}
+a{
+    color: white;
+        text-decoration: none;
+        font-weight: 100;
+        font-size: 15px;
+}
+.menulogo{
+    height: 30px;
+    width: 30px;
+}
+.main{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 20px;
+
+}
+.p1{
+    font-size: 100px;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 0px;
+    margin-top: 0px    ;
+}
+.p2{
+    color: white;
+}
+button{
+    background-color: white;
+    border: none;
+    height: 35px;
+    width: 160px;
+    border-radius: 17.5px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.main2{
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+.pic1:hover{ 
+    margin-top: 5px;
+}
+.pic1{
+    height: 200px;
+        width: 170px;
+        padding: 5px;
+        margin: 10px;
+        border-radius: 15px;
+        background-image: url(./pic-1.jpg);
+        position: relative;
+        transition: ease;
+        transition-duration: 1s;
+        
+}
+.pic2:hover {
+    margin-top: 5px;
+}
+.pic2 {
+    height: 200px;
+    width: 170px;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 15px;
+    background-image: url(./pic-2.jpg);
+    position: relative;
+    transition: ease;
+    transition-duration: 1s;
+}
+.pic3:hover {
+    margin-top: 5px;
+}
+.pic3 {
+    height: 200px;
+    width: 170px;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 15px;
+    background-image: url(./pic-3.jpg);
+    position: relative;
+    transition: ease;
+    transition-duration: 1s;
+}
+.pic4:hover {
+    margin-top: 5px;
+}
+.pic4 {
+    height: 200px;
+    width: 170px;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 15px;
+    background-image: url(./pic-4.jpg);
+    position: relative;
+    transition: ease;
+    transition-duration: 1s;
+}
+.p3{
+    color: white;
+}
+.p4{
+    color: white;
+    font-size: small;
+}
